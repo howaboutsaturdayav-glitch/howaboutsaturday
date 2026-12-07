@@ -333,6 +333,15 @@
 </header>
 
 
+<style>
+.post-body>*{margin:0 0 2rem;}
+.post-top{display:flex;gap:1.75rem;align-items:flex-start;flex-wrap:wrap;}
+.post-photo{flex:0 0 260px;max-width:100%;border-radius:12px;overflow:hidden;}
+.post-photo img{width:100%;height:auto;display:block;}
+.post-top-text{flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:2rem;}
+.post-top-text>*{margin:0;}
+@media(max-width:600px){.post-photo{flex-basis:100%;max-width:326px;margin:0 auto;}}
+</style>
 <article style="max-width:740px;margin:0 auto;padding:3rem 2rem 5rem;">
   <div style="margin-bottom:2rem;">
     <a href="../lifestyle.html" style="font-family:'Jost',sans-serif;font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:#d4847a;text-decoration:none;">&#8592; Life Outside the Kitchen</a>
@@ -341,19 +350,21 @@
   <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,5vw,3rem);font-weight:700;color:#5383c6;line-height:1.05;margin:0 0 1rem;">How to host a holiday caf&eacute; at home (the complete guide)</h1>
   <p style="font-family:'Jost',sans-serif;font-size:0.85rem;color:#5a3e32;opacity:0.6;margin:0 0 2.5rem;border-bottom:1px solid #f0d4a8;padding-bottom:1.5rem;">Amy &nbsp;&middot;&nbsp; Dec 4, 2026</p>
 
-  <div style="max-width:360px;margin:0 auto 2.5rem;border-radius:12px;overflow:hidden;">
-    <img src="../images/lifestyle/holiday-cafe-guide-inside.jpg" alt="My holiday caf&eacute; at home" style="width:100%;height:auto;display:block;" onerror="this.parentNode.style.display='none'">
-  </div>
-
-  <div style="font-size:0.95rem;line-height:1.9;color:#5a3e32;display:flex;flex-direction:column;gap:2rem;">
-
-    <p style="margin:0;">I just hosted my second home caf&eacute;, and this time it was a holiday edition for my close friends. It has always been a dream of mine to open my own caf&eacute;, and hosting one at home is the closest I have gotten so far. This guide is everything I did, in the order I did it, so you can host your own without the stress.</p>
-
-    <section>
+  <div class="post-body" style="font-size:0.95rem;line-height:1.9;color:#5a3e32;">
+    <div class="post-top">
+      <div class="post-photo"><img src="../images/lifestyle/holiday-cafe-guide-inside.jpg" alt="My holiday caf&eacute; at home" onerror="this.parentNode.style.display='none'"></div>
+      <div class="post-top-text">
+        <p style="margin:0;">I just hosted my second home caf&eacute;, and this time it was a holiday edition for my close friends. It has always been a dream of mine to open my own caf&eacute;, and hosting one at home is the closest I have gotten so far. This guide is everything I did, in the order I did it, so you can host your own without the stress.</p>
+        <section>
       <p style="font-family:'Jost',sans-serif;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:#d4847a;margin:0 0 0.35rem;">Step 1</p>
       <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.7rem;font-weight:700;color:#5383c6;line-height:1.15;margin:1rem 0 0;">Pick a theme</h2>
       <p style="margin:0.9rem 0 0;">The theme decides everything else: your colours, your menu and your d&eacute;cor. Since it was so close to the holidays, a holiday caf&eacute; just made sense. I made a Pinterest board so I knew how I wanted the bakes, the drinks and the table to look before I bought anything.</p>
     </section>
+      </div>
+    </div>
+
+
+
     <section>
       <p style="font-family:'Jost',sans-serif;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:#d4847a;margin:0 0 0.35rem;">Step 2</p>
       <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.7rem;font-weight:700;color:#5383c6;line-height:1.15;margin:1rem 0 0;">Shop your pantry first</h2>
@@ -395,7 +406,7 @@
       <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.7rem;font-weight:700;color:#5383c6;line-height:1.15;margin:1rem 0 0;">Caf&eacute; day</h2>
       <p style="margin:0.9rem 0 0;">I baked almost everything the day before and only made the sticky buns that morning so they would be fresh. While the dough rose, I got ready, did more dishes and put stickers on the cups. The buns came out right before our first guest walked in, and since everyone came on time, it went from zero to a hundred fast.</p>
     </section>
-    <section style="background:#faebd8;border:1px solid #f0d4a8;border-radius:12px;padding:1.75rem 1.5rem;">
+    <section class="post-box" style="background:#faebd8;border:1px solid #f0d4a8;border-radius:12px;padding:1.75rem 1.5rem;">
       <p style="font-family:'Jost',sans-serif;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:#d4847a;margin:0 0 0.35rem;">Free download</p>
       <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.7rem;font-weight:700;color:#5383c6;line-height:1.15;margin:0;">Free holiday caf&eacute; printables</h2>
       <p style="margin:0.9rem 0 0;">The little printed details are what make a home caf&eacute; feel like a real caf&eacute;. I have put together the same tools I use, so you can skip straight to the fun part.</p>
@@ -410,11 +421,9 @@
       </ol>
       <p style="margin:0.9rem 0 0;">Every page ends with my hosting tips, like setting your budget before you pick recipes, putting an RSVP deadline on the invite, and setting up the drink station the night before.</p>
       <p style="margin:1.25rem 0 0;"><a href="../downloads/host-your-own-cafe-cheat-sheet.pdf" style="display:inline-block;background:#5383c6;color:#fde9c8;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.85rem 1.4rem;border-radius:6px;">Download the free cheat sheet (PDF)</a></p>
-      <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;font-weight:700;color:#5a3e32;margin:1.75rem 0 0;">How to use them</h3>
-      <p style="margin:0.6rem 0 0;">Work through it from page one, since each step builds on the last. Your guest count in step two sets your quantities in step three, and your RSVPs in step four tell you if you need a vegan or gluten free option. Order any stickers or printed menus about 2 weeks ahead, because paper does not go bad.</p>
     </section>
 
-    <div style="padding-top:1.5rem;border-top:1px solid #f0d4a8;display:flex;gap:1.5rem;flex-wrap:wrap;font-size:0.95rem;">
+    <div class="post-more" style="padding-top:1.5rem;border-top:1px solid #f0d4a8;display:flex;gap:1.5rem;flex-wrap:wrap;font-size:0.95rem;">
       <span style="color:#5a3e32;opacity:0.5;">More from Amy:</span>
       <a href="../series-holiday-baking.html" style="color:#5383c6;text-decoration:none;">Winter Holiday Baking &#8594;</a>
       <a href="../lifestyle.html" style="color:#5383c6;text-decoration:none;">Life Outside the Kitchen &#8594;</a>
