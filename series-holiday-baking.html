@@ -284,6 +284,26 @@
 
       .cafe-grid{grid-template-columns:repeat(4,1fr);}
     @media(max-width:860px){.cafe-grid{grid-template-columns:repeat(2,1fr);}}
+      .year-block{margin-top:3rem;}
+    .year-title{font-family:var(--serif);font-size:2.2rem;font-weight:700;color:var(--terracotta);line-height:1.1;margin:0 0 0.4rem;padding-bottom:0.6rem;border-bottom:2px solid var(--warm-tan);}
+    .year-sub{font-size:0.9rem;color:var(--mid);opacity:0.8;margin:0.6rem 0 0;}
+      .hb-wrap{padding-top:0.5rem;}
+    .filters{display:flex;flex-direction:column;gap:0.6rem;margin:0 0 2rem;}
+    .fl-row{display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;}
+    .fl-label{font-family:var(--sans);font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--light-mid);width:3rem;}
+    .chip{font-family:var(--sans);font-size:0.78rem;color:var(--mid);background:transparent;border:1px solid var(--warm-tan);border-radius:999px;padding:0.35rem 0.9rem;cursor:pointer;}
+    .chip:hover{border-color:var(--terracotta);color:var(--terracotta);}
+    .chip.on{background:var(--terracotta);border-color:var(--terracotta);color:#fff;}
+    .yr{margin-bottom:3.5rem;}
+    .yr-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:2px solid var(--warm-tan);padding-bottom:0.6rem;}
+    .yr-title{font-family:var(--serif);font-size:2.2rem;font-weight:700;color:var(--terracotta);line-height:1.1;}
+    .yr-count{font-family:var(--sans);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--light-mid);white-space:nowrap;}
+    .yr-sub{font-size:0.9rem;color:var(--mid);opacity:0.8;margin:0.7rem 0 1.5rem;max-width:62ch;}
+    .grp{margin-bottom:2rem;}
+    .grp-title{font-family:var(--serif);font-size:1.25rem;font-weight:700;color:var(--mid);border-left:4px solid #d4847a;padding-left:0.8rem;margin-bottom:1rem;}
+    .sr-grid.four{grid-template-columns:repeat(4,1fr);}
+    @media(max-width:860px){.sr-grid.four{grid-template-columns:repeat(2,1fr);}.yr-title{font-size:1.8rem;}}
+    .empty{font-size:0.95rem;color:var(--mid);opacity:0.8;}
   </style>
 </head>
 <body>
@@ -319,7 +339,6 @@
         <a class="nav-dropdown-item" href="series-flavours.html">Flavours of My Childhood</a>
         <a class="nav-dropdown-item" href="series-matcha.html">Matcha Series</a>
         <a class="nav-dropdown-item" href="series-hojicha.html">Hojicha Series</a>
-        <a class="nav-dropdown-item" href="series-holiday-cookies.html">Holiday Cookies</a>
         <a class="nav-dropdown-item" href="series-holiday-baking.html">Winter Holiday Baking</a>
       </div>
     </div>
@@ -348,7 +367,6 @@
         <a style="display:block;padding:0.6rem 2rem;font-size:0.82rem;color:var(--mid);text-decoration:none;border-bottom:1px solid var(--warm-tan);" href="series-flavours.html">Flavours of My Childhood</a>
         <a style="display:block;padding:0.6rem 2rem;font-size:0.82rem;color:var(--mid);text-decoration:none;border-bottom:1px solid var(--warm-tan);" href="series-matcha.html">Matcha Series</a>
         <a style="display:block;padding:0.6rem 2rem;font-size:0.82rem;color:var(--mid);text-decoration:none;border-bottom:1px solid var(--warm-tan);" href="series-hojicha.html">Hojicha Series</a>
-        <a style="display:block;padding:0.6rem 2rem;font-size:0.82rem;color:var(--mid);text-decoration:none;border-bottom:1px solid var(--warm-tan);" href="series-holiday-cookies.html">Holiday Cookies</a>
         <a style="display:block;padding:0.6rem 2rem;font-size:0.82rem;color:var(--mid);text-decoration:none;" href="series-holiday-baking.html">Winter Holiday Baking</a>
       </div>
     </div>
@@ -361,19 +379,67 @@
 <div class="page-header">
   <p class="page-eyebrow">Series · Winter Holiday Baking</p>
   <h1 class="page-title">Winter Holiday Baking</h1>
-  <p class="page-sub">Everything I bake for Christmas and the winter holidays, all in one place. A Russian honey cake for sharing, a gingerbread hojicha loaf, peppermint brownies for every Christmas gathering, a cereal milk matcha latte, and five tea infused holiday cookies. Plus the full holiday caf&eacute; series: the complete hosting guide, a make ahead baking timeline, four bakes and two lattes.</p>
+  <p class="page-sub">Everything I bake for Christmas and the winter holidays, the Teasmas tea cookies from 2026 and 2025, plus all my general holiday bakes and drinks.</p>
 </div>
 
-<div class="sr-section">
-  <h2 class="cat-section-title" style="border-left:5px solid #5383c6;padding-left:1rem;">The Holiday Caf&eacute;</h2>
-  <div class="sr-grid cafe-grid">
-    <a class="sr-card" href="lifestyle/how-to-host-a-holiday-cafe-at-home.html">
-      <div class="sr-img"><img src="images/lifestyle/holiday-cafe-guide.jpg" alt="How to host a holiday café at home" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">☕</div></div>
-      <div class="sr-body"><p class="sr-tag">Guide</p><h3 class="sr-title">How to Host a Holiday Caf&eacute; at Home</h3></div>
+<div class="sr-section hb-wrap">
+<section class="yr" id="teasmas-2026">
+  <div class="yr-head"><h2 class="yr-title">2026 Teasmas Cookies</h2><span class="yr-count">1 recipe</span></div>
+  <p class="yr-sub">Five days of tea Christmas cookies, starting with day 1.</p>
+  <div class="sr-grid four">
+    <a class="sr-card" href="Recipe/black-sesame-chai-cookies-with-cream-cheese.html">
+      <div class="sr-img"><img src="images/black-sesame-chai-cookies-with-cream-cheese.jpg" alt="Black Sesame Chai Cookies with Cream Cheese" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍪</div></div>
+      <div class="sr-body"><p class="sr-tag">Day 1 · Cookies</p><h3 class="sr-title">Black Sesame Chai Cookies with Cream Cheese</h3></div>
     </a>
-    <a class="sr-card" href="lifestyle/make-ahead-holiday-bakes-and-baking-timeline.html">
-      <div class="sr-img"><img src="images/lifestyle/holiday-cafe-bakes.jpg" alt="Make ahead holiday bakes and my baking timeline" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🗓️</div></div>
-      <div class="sr-body"><p class="sr-tag">Timeline</p><h3 class="sr-title">Make Ahead Holiday Bakes and My Baking Timeline</h3></div>
+  </div>
+</section>
+
+<section class="yr" id="teasmas-2025">
+  <div class="yr-head"><h2 class="yr-title">2025 Teasmas Cookies</h2><span class="yr-count">5 recipes</span></div>
+  <p class="yr-sub">The original five tea Christmas cookies from last year.</p>
+  <div class="sr-grid four">
+    <a class="sr-card" href="Recipe/blueberry-muffin-tea-matcha-snowballs.html">
+      <div class="sr-img"><img src="images/blueberry-muffin-tea-matcha-snowballs.jpg" alt="Blueberry Muffin Tea Matcha Snowballs" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Day 1 · Cookies</p><h3 class="sr-title">Blueberry Muffin Tea Matcha Snowballs</h3></div>
+    </a>
+    <a class="sr-card" href="Recipe/jasmine-creme-brulee-shortbread.html">
+      <div class="sr-img"><img src="images/jasmine-creme-brulee-shortbread.jpg" alt="Jasmine Creme Brulee Shortbread" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Day 2 · Cookies</p><h3 class="sr-title">Jasmine Creme Brulee Shortbread</h3></div>
+    </a>
+    <a class="sr-card" href="Recipe/saigon-chai-gingerbread-cookies.html">
+      <div class="sr-img"><img src="images/saigon-chai-gingerbread-cookies.jpg" alt="Saigon Chai Gingerbread Cookies" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Day 3 · Cookies</p><h3 class="sr-title">Saigon Chai Gingerbread Cookies</h3></div>
+    </a>
+    <a class="sr-card" href="Recipe/vanilla-cappuccino-choc-chip-cookies.html">
+      <div class="sr-img"><img src="images/vanilla-cappuccino-choc-chip-cookies.jpg" alt="Vanilla Cappuccino Choc Chip Cookies" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Day 4 · Cookies</p><h3 class="sr-title">Vanilla Cappuccino Choc Chip Cookies</h3></div>
+    </a>
+    <a class="sr-card" href="Recipe/peanut-butter-thumbprint-cookies.html">
+      <div class="sr-img"><img src="images/peanut-butter-thumbprint-cookies.jpg" alt="Peanut Butter Thumbprint Cookies" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Day 5 · Cookies</p><h3 class="sr-title">Peanut Butter Thumbprint Cookies</h3></div>
+    </a>
+  </div>
+</section>
+
+<section class="yr" id="holiday-bakes">
+  <div class="yr-head"><h2 class="yr-title">Holiday Bakes</h2><span class="yr-count">11 recipes</span></div>
+  <p class="yr-sub">Cakes, loaves, brownies, caf&eacute; bakes and holiday drinks.</p>
+  <div class="sr-grid four">
+    <a class="sr-card" href="Recipe/cranberry-orange-earl-grey-basque-cheesecake.html">
+      <div class="sr-img"><img src="images/cranberry-orange-earl-grey-basque-cheesecake.jpg" alt="Cranberry Orange Earl Grey Basque Cheesecake" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍰</div></div>
+      <div class="sr-body"><p class="sr-tag">Cake</p><h3 class="sr-title">Cranberry Orange Earl Grey Basque Cheesecake</h3></div>
+    </a>
+    <a class="sr-card" href="Recipe/russian-honey-cake.html">
+      <div class="sr-img"><img src="images/russian-honey-cake.jpg" alt="Honey Russian Cake" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Cake</p><h3 class="sr-title">Honey Russian Cake</h3></div>
+    </a>
+    <a class="sr-card" href="Recipe/gingerbread-hojicha-loaf.html">
+      <div class="sr-img"><img src="images/gingerbread-hojicha-loaf.jpg" alt="Gingerbread Hojicha Loaf" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Loaf</p><h3 class="sr-title">Gingerbread Hojicha Loaf</h3></div>
+    </a>
+    <a class="sr-card" href="Recipe/peppermint-chocolate-brownie.html">
+      <div class="sr-img"><img src="images/peppermint-chocolate-brownie.jpg" alt="Peppermint Chocolate Brownie" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
+      <div class="sr-body"><p class="sr-tag">Brownie</p><h3 class="sr-title">Peppermint Chocolate Brownie</h3></div>
     </a>
     <a class="sr-card" href="Recipe/cheese-and-sundried-tomato-scones.html">
       <div class="sr-img"><img src="images/cheese-and-sundried-tomato-scones.jpg" alt="Cheese and Sundried Tomato Scones" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🧀</div></div>
@@ -399,66 +465,13 @@
       <div class="sr-img"><img src="images/peppermint-white-chocolate-latte.jpg" alt="Peppermint White Chocolate Latte" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">☕</div></div>
       <div class="sr-body"><p class="sr-tag">Latte</p><h3 class="sr-title">Peppermint White Chocolate Latte</h3></div>
     </a>
-  </div>
-</div>
-
-<div class="sr-section">
-  <h2 class="cat-section-title" style="border-left:5px solid #d4847a;padding-left:1rem;">Cakes, Loaves and Brownies</h2>
-  <div class="sr-grid">
-    <a class="sr-card" href="Recipe/cranberry-orange-earl-grey-basque-cheesecake.html">
-      <div class="sr-img"><img src="images/cranberry-orange-earl-grey-basque-cheesecake.jpg" alt="Cranberry Orange Earl Grey Basque Cheesecake" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍰</div></div>
-      <div class="sr-body"><p class="sr-tag">Cake</p><h3 class="sr-title">Cranberry Orange Earl Grey Basque Cheesecake</h3></div>
-    </a>
-
-    <a class="sr-card" href="Recipe/russian-honey-cake.html">
-      <div class="sr-img"><img src="images/russian-honey-cake.jpg" alt="Honey Russian Cake" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Cake</p><h3 class="sr-title">Honey Russian Cake</h3></div>
-    </a>
-    <a class="sr-card" href="Recipe/gingerbread-hojicha-loaf.html">
-      <div class="sr-img"><img src="images/gingerbread-hojicha-loaf.jpg" alt="Gingerbread Hojicha Loaf" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Loaf</p><h3 class="sr-title">Gingerbread Hojicha Loaf</h3></div>
-    </a>
-    <a class="sr-card" href="Recipe/peppermint-chocolate-brownie.html">
-      <div class="sr-img"><img src="images/peppermint-chocolate-brownie.jpg" alt="Peppermint Chocolate Brownie" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Brownie</p><h3 class="sr-title">Peppermint Chocolate Brownie</h3></div>
-    </a>
-  </div>
-</div>
-
-<div class="sr-section">
-  <h2 class="cat-section-title" style="border-left:5px solid #d4847a;padding-left:1rem;">Holiday Drinks</h2>
-  <div class="sr-grid">
     <a class="sr-card" href="Recipe/hot-chocolate-sugar-cookie-toast-crunch-matcha-latte.html">
       <div class="sr-img"><img src="images/hot-chocolate-sugar-cookie-toast-crunch-matcha-latte.jpg" alt="Hot Chocolate and Sugar Cookie Toast Crunch Cereal Milk Matcha Latte" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
       <div class="sr-body"><p class="sr-tag">Drinks</p><h3 class="sr-title">Hot Chocolate and Sugar Cookie Toast Crunch Cereal Milk Matcha Latte</h3></div>
     </a>
   </div>
-</div>
+</section>
 
-<div class="sr-section">
-  <h2 class="cat-section-title" style="border-left:5px solid #d4847a;padding-left:1rem;">Holiday Cookies</h2>
-  <div class="sr-grid">
-    <a class="sr-card" href="Recipe/blueberry-muffin-tea-matcha-snowballs.html">
-      <div class="sr-img"><img src="images/blueberry-muffin-tea-matcha-snowballs.jpg" alt="Blueberry Muffin Tea Matcha Snowballs" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Day 1 · Cookies</p><h3 class="sr-title">Blueberry Muffin Tea Matcha Snowballs</h3></div>
-    </a>
-    <a class="sr-card" href="Recipe/jasmine-creme-brulee-shortbread.html">
-      <div class="sr-img"><img src="images/jasmine-creme-brulee-shortbread.jpg" alt="Jasmine Creme Brulee Shortbread" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Day 2 · Cookies</p><h3 class="sr-title">Jasmine Creme Brulee Shortbread</h3></div>
-    </a>
-    <a class="sr-card" href="Recipe/saigon-chai-gingerbread-cookies.html">
-      <div class="sr-img"><img src="images/saigon-chai-gingerbread-cookies.jpg" alt="Saigon Chai Gingerbread Cookies" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Day 3 · Cookies</p><h3 class="sr-title">Saigon Chai Gingerbread Cookies</h3></div>
-    </a>
-    <a class="sr-card" href="Recipe/vanilla-cappuccino-choc-chip-cookies.html">
-      <div class="sr-img"><img src="images/vanilla-cappuccino-choc-chip-cookies.jpg" alt="Vanilla Cappuccino Choc Chip Cookies" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Day 4 · Cookies</p><h3 class="sr-title">Vanilla Cappuccino Choc Chip Cookies</h3></div>
-    </a>
-    <a class="sr-card" href="Recipe/peanut-butter-thumbprint-cookies.html">
-      <div class="sr-img"><img src="images/peanut-butter-thumbprint-cookies.jpg" alt="Peanut Butter Thumbprint Cookies" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="sr-fallback">🍵</div></div>
-      <div class="sr-body"><p class="sr-tag">Day 5 · Cookies</p><h3 class="sr-title">Peanut Butter Thumbprint Cookies</h3></div>
-    </a>
-  </div>
 </div>
 
 <footer>
@@ -480,7 +493,7 @@
 
 <script>
 (function(){
-  var recipes = [{title:"Cranberry Orange Earl Grey Basque Cheesecake",tag:"Cake",url:"Recipe/cranberry-orange-earl-grey-basque-cheesecake.html"},{title:"Gingerbread Matcha Latte Cookies",tag:"Cookies",url:"Recipe/gingerbread-matcha-latte-cookies.html"},{title:"Cheese and Sundried Tomato Scones",tag:"Baking",url:"Recipe/cheese-and-sundried-tomato-scones.html"},{title:"Maple Pecan Sticky Buns with Cardamom Cinnamon Swirl",tag:"Baking",url:"Recipe/maple-pecan-sticky-buns.html"},{title:"Chai Banana Bread with Maple Cream Cheese and Maple Walnuts",tag:"Loaf",url:"Recipe/chai-banana-bread-maple-cream-cheese-frosting.html"},{title:"Maple Miso Pecan Latte",tag:"Drinks",url:"Recipe/maple-miso-pecan-latte.html"},{title:"Peppermint White Chocolate Latte",tag:"Drinks",url:"Recipe/peppermint-white-chocolate-latte.html"},
+  var recipes = [{title:"Black Sesame Chai Cookies with Cream Cheese",tag:"Cookies",url:"Recipe/black-sesame-chai-cookies-with-cream-cheese.html"},{title:"Cranberry Orange Earl Grey Basque Cheesecake",tag:"Cake",url:"Recipe/cranberry-orange-earl-grey-basque-cheesecake.html"},{title:"Gingerbread Matcha Latte Cookies",tag:"Cookies",url:"Recipe/gingerbread-matcha-latte-cookies.html"},{title:"Cheese and Sundried Tomato Scones",tag:"Baking",url:"Recipe/cheese-and-sundried-tomato-scones.html"},{title:"Maple Pecan Sticky Buns with Cardamom Cinnamon Swirl",tag:"Baking",url:"Recipe/maple-pecan-sticky-buns.html"},{title:"Chai Banana Bread with Maple Cream Cheese and Maple Walnuts",tag:"Loaf",url:"Recipe/chai-banana-bread-maple-cream-cheese-frosting.html"},{title:"Maple Miso Pecan Latte",tag:"Drinks",url:"Recipe/maple-miso-pecan-latte.html"},{title:"Peppermint White Chocolate Latte",tag:"Drinks",url:"Recipe/peppermint-white-chocolate-latte.html"},
     {title:"Almond Hot Chocolate with Jasmine Whipped Cream",tag:"Drinks",url:"Recipe/almond-hot-chocolate.html"},
     {title:"Almond Poppy Berries Muffin",tag:"Muffin",url:"Recipe/almond-poppy-berries-muffin.html"},
     {title:"Apple Cider Donut",tag:"Baking",url:"Recipe/apple-cider-donut.html"},
@@ -608,7 +621,7 @@
   var input = document.getElementById('mob-search-input');
   var results = document.getElementById('mob-search-results');
   if(!input||!results) return;
-  var recipes = [{title:"Cranberry Orange Earl Grey Basque Cheesecake",tag:"Cake",url:"Recipe/cranberry-orange-earl-grey-basque-cheesecake.html"},{title:"Gingerbread Matcha Latte Cookies",tag:"Cookies",url:"Recipe/gingerbread-matcha-latte-cookies.html"},{title:"Cheese and Sundried Tomato Scones",tag:"Baking",url:"Recipe/cheese-and-sundried-tomato-scones.html"},{title:"Maple Pecan Sticky Buns with Cardamom Cinnamon Swirl",tag:"Baking",url:"Recipe/maple-pecan-sticky-buns.html"},{title:"Chai Banana Bread with Maple Cream Cheese and Maple Walnuts",tag:"Loaf",url:"Recipe/chai-banana-bread-maple-cream-cheese-frosting.html"},{title:"Maple Miso Pecan Latte",tag:"Drinks",url:"Recipe/maple-miso-pecan-latte.html"},{title:"Peppermint White Chocolate Latte",tag:"Drinks",url:"Recipe/peppermint-white-chocolate-latte.html"},
+  var recipes = [{title:"Black Sesame Chai Cookies with Cream Cheese",tag:"Cookies",url:"Recipe/black-sesame-chai-cookies-with-cream-cheese.html"},{title:"Cranberry Orange Earl Grey Basque Cheesecake",tag:"Cake",url:"Recipe/cranberry-orange-earl-grey-basque-cheesecake.html"},{title:"Gingerbread Matcha Latte Cookies",tag:"Cookies",url:"Recipe/gingerbread-matcha-latte-cookies.html"},{title:"Cheese and Sundried Tomato Scones",tag:"Baking",url:"Recipe/cheese-and-sundried-tomato-scones.html"},{title:"Maple Pecan Sticky Buns with Cardamom Cinnamon Swirl",tag:"Baking",url:"Recipe/maple-pecan-sticky-buns.html"},{title:"Chai Banana Bread with Maple Cream Cheese and Maple Walnuts",tag:"Loaf",url:"Recipe/chai-banana-bread-maple-cream-cheese-frosting.html"},{title:"Maple Miso Pecan Latte",tag:"Drinks",url:"Recipe/maple-miso-pecan-latte.html"},{title:"Peppermint White Chocolate Latte",tag:"Drinks",url:"Recipe/peppermint-white-chocolate-latte.html"},
     {title:"Almond Hot Chocolate with Jasmine Whipped Cream",tag:"Drinks",url:"Recipe/almond-hot-chocolate.html"},
     {title:"Almond Poppy Berries Muffin",tag:"Muffin",url:"Recipe/almond-poppy-berries-muffin.html"},
     {title:"Apple Cider Donut",tag:"Baking",url:"Recipe/apple-cider-donut.html"},
